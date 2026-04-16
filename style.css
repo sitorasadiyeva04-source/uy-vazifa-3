@@ -1,0 +1,144 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+
+body {
+    padding: 0 10%;
+    background: #fff;
+}
+
+/* Навигация */
+header ul li a {
+    text-decoration: none;
+    color: #333;
+    margin-left: 10px;
+    font-size: 14px;
+    padding: 5px 15px; /* Внутренние отступы, чтобы фон был шире текста */
+    border-radius: 20px; /* Скругление углов фона */
+    transition: 0.3s; /* Плавный переход цвета */
+}
+
+/* Эффект при наведении (hover) */
+header ul li a:hover {
+    background-color: #8cc63f; /* Тот самый зеленый цвет */
+    color: white; /* Цвет текста меняется на белый для контраста */
+}
+header nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 0;
+}
+
+header ul {
+    display: flex;
+    list-style: none;
+}
+.logo{
+     width: 60px;
+}
+.hero{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 50px;
+}
+.hero-text h1{
+    font-size: 80px;
+    color: #8cc63f;
+}
+.hero-image img{
+    width: 450px;
+}
+.content-grid{
+    display: grid;
+    grid-template-columns: 1.5fr 1fr;
+}
+.main-article img {
+    width: 100%;
+    max-width: 400px;
+    display: block;
+    margin-bottom: 20px;
+}
+.main-article img{
+    width: 100%;
+    max-width: 400px;
+    display: block;
+    margin-bottom: 20px;
+}
+.main-article h3 {
+    margin-bottom: 15px;
+}
+.main-article p {
+    color: #666;
+    line-height: 1.6;
+    font-size: 14px;
+}
+
+.card {
+    display: flex;
+    align-items: center;
+    border: 1px solid #333;
+    padding: 10px;
+    margin-bottom: 15px;
+}
+.card-img {
+    width: 100px;
+    height: 100px;
+    background: #f0f0f0;
+    border-radius: 50%;
+    margin-right: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    border: 5px solid #f9f9ba; /* Желтый круг */
+}
+.card-img img {
+    width: 80%;
+}
+
+.card-info h4 {
+    font-size: 16px;
+    margin-bottom: 5px;
+}
+
+.card-info p {
+    font-size: 12px;
+    color: #777;
+}
+footer {
+    margin-top: 50px;
+    padding: 40px 0;
+    border-top: 1px solid #eee;
+    text-align: center;
+    justify-content: space-between;
+}
+
+
+
+.footer-link a {
+    margin: 0 10px;
+    text-decoration: none;
+    color: #333;
+    font-size: 20px;
+    justify-content: flex-end;
+    margin-bottom: 25px;
+     text-decoration: none;
+    color: #333;
+    margin-left: 10px;
+    font-size: 14px;
+    padding: 5px 15px; /* Внутренние отступы, чтобы фон был шире текста */
+    border-radius: 20px; /* Скругление углов фона */
+    transition: 0.3s; /* Плавный переход цвета */
+}
+
+
+footer a:hover{
+    background-color: #8cc63f;
+    color: black;
+}
